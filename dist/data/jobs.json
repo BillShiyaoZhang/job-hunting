@@ -1,8 +1,240 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T13:31:12Z",
+  "generated_at": "2026-12-10T15:56:40Z",
   "demo": false,
   "jobs": [
+    {
+      "id": "cea2d3255f64aeef2514",
+      "title": "AI智能体评测高级工程师",
+      "company": "腾讯",
+      "location": "中国 · 深圳",
+      "workplace": "unknown",
+      "employment_type": "",
+      "salary": "",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2116858006519070720",
+      "description": "1.负责腾讯自研龙虾WorkBuddy/腾讯AI IDE CodeBuddy产品质量保障及AI评测工作，推动产品质量体系，生成效果提升； 2.负责大语言模型（LLM）及Agent系统的评测体系设计与持续演进，覆盖模型能力评测、Agent任务评测、端到端产品功能评测等，构建Benchmark； 3.跟踪业界评测基准动态（如 SWE-bench、HumanEval、MMLU、AgentBench 等），结合业务场景进行适配与创新； 4.从无到有参与产品AI评测算法、评测标准和评测流程制定，构建评测集、评测执行器，推进评测刚才体系建设。",
+      "tags": [
+        "技术",
+        "CSIG",
+        "五年以上工作经验"
+      ],
+      "published_at": null,
+      "updated_at": "2026-12-09T16:00:00Z",
+      "expires_at": null,
+      "first_seen_at": "2026-12-10T15:56:40Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
+      "source_id": "tencent",
+      "source_name": "腾讯招聘",
+      "source_ids": [
+        "tencent"
+      ],
+      "status": "active",
+      "demo": false,
+      "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2116858006519070720"
+    },
+    {
+      "id": "ab2530957a52c1c8639d",
+      "title": "《异人之下》游戏客户端开发工程师（基建方向）",
+      "company": "腾讯",
+      "location": "中国 · 深圳",
+      "workplace": "unknown",
+      "employment_type": "",
+      "salary": "",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2130855284510470144",
+      "description": "1.负责AssetBundle的改造和优化，包含业务层和引擎层； 2.负责游戏更新模块，包含资源增量更新、资源热更新、代码热修复； 3.负责游戏运行时的加载、卸载逻辑； 4.负责项目资产的管理，搭建完善的管理流程，确保符合打包要求。",
+      "tags": [
+        "技术",
+        "IEG",
+        "三年以上工作经验"
+      ],
+      "published_at": null,
+      "updated_at": "2026-12-09T16:00:00Z",
+      "expires_at": null,
+      "first_seen_at": "2026-12-10T15:56:40Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
+      "source_id": "tencent",
+      "source_name": "腾讯招聘",
+      "source_ids": [
+        "tencent"
+      ],
+      "status": "active",
+      "demo": false,
+      "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2130855284510470144"
+    },
+    {
+      "id": "a77c60784e6ba14b3b87",
+      "title": "买量创意编导（AI 剧情 / 入口玩法策划）",
+      "company": "腾讯",
+      "location": "中国 · 广州",
+      "workplace": "unknown",
+      "employment_type": "",
+      "salary": "",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2130962819116613632",
+      "description": "1.爆款脚本与黄金前 3 秒设计：负责休闲游戏买量视频、副玩法试玩广告的选题脑暴、脚本撰写与分镜设计，精准设计前 3 秒吸睛钩子（Hook）及下载引导（CTA）； 2.AI 编剪一体成片：运用 AI 视频与图像工具（可灵、即梦、Vidu、Runway、Midjourney 等）配合剪映/PR，独立完成 AI 剧情短片、AI 漫剧或解说类买量素材的成片制作（不只写文档，需具备直接出片能力）； 3.全网热梗与竞品像素级拆解：每日监测快手、TikTok 及 DataEye榜单，快速捕捉全网热梗、短剧爽点与竞品爆款结构，24 小时内转化为本项目的可投素材； 4.数据复盘迭代：跟踪所负责脚本的点击率（CTR）、前 3 秒完播率与转化成本，针对跑量方向进行高频二创裂变。",
+      "tags": [
+        "营销与公关",
+        "IEG",
+        "三年以上工作经验"
+      ],
+      "published_at": null,
+      "updated_at": "2026-12-09T16:00:00Z",
+      "expires_at": null,
+      "first_seen_at": "2026-12-10T15:56:40Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
+      "source_id": "tencent",
+      "source_name": "腾讯招聘",
+      "source_ids": [
+        "tencent"
+      ],
+      "status": "active",
+      "demo": false,
+      "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2130962819116613632"
+    },
+    {
+      "id": "679dc25a37cde2c8b1b5",
+      "title": "天美J1工作室-游戏测试开发工程师-新星引力计划",
+      "company": "腾讯",
+      "location": "中国 · 深圳",
+      "workplace": "unknown",
+      "employment_type": "",
+      "salary": "",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2115285998689759232",
+      "description": "1.负责移动游戏全生命周期的质量保障工作，重点运用AI技术优化功能测试、性能测试、兼容性测试等核心环节，推动测试流程智能化升级； 2.主导Vibing Coding实践，通过自然语言交互或低代码方式调用大模型能力，快速生成、迭代及维护高复用性测试工具与脚本，提升自动化测试开发效率； 3.设计并实施基于AI Agent的智能测试方案，完成测试任务自动分发、执行过程监控及结果智能分析，探索Agent模拟玩家操作路径以发现隐藏逻辑缺陷； 4.针对数值平衡验证、回归测试耗时、缺陷定位模糊等业务痛点，研发AI驱动的专项检测工具或智能插件，实现测试效能提升； 5.深入解析游戏客户端/服务端架构，结合AI代码理解能力开展影响范围评估，精准设计测试用例并推动开发侧快速修复质量问题。",
+      "tags": [
+        "技术",
+        "IEG",
+        "三年以上工作经验"
+      ],
+      "published_at": null,
+      "updated_at": "2026-12-09T16:00:00Z",
+      "expires_at": null,
+      "first_seen_at": "2026-12-10T15:56:40Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
+      "source_id": "tencent",
+      "source_name": "腾讯招聘",
+      "source_ids": [
+        "tencent"
+      ],
+      "status": "active",
+      "demo": false,
+      "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2115285998689759232"
+    },
+    {
+      "id": "2321ad3d870eb9418daf",
+      "title": "《三角洲行动》-客户端开发工程师-CPU优化",
+      "company": "腾讯",
+      "location": "中国 · 深圳",
+      "workplace": "unknown",
+      "employment_type": "",
+      "salary": "",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2095766661624938496",
+      "description": "1.负责内网版本性能数据分析，发现并推动性能问题的优化； 2.监控外网性能数据，保障外网性能数据的稳定； 3.负责UE引擎底层功能的单点性能优化。",
+      "tags": [
+        "技术",
+        "IEG",
+        "两年以上工作经验"
+      ],
+      "published_at": null,
+      "updated_at": "2026-12-09T16:00:00Z",
+      "expires_at": null,
+      "first_seen_at": "2026-12-10T15:56:40Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
+      "source_id": "tencent",
+      "source_name": "腾讯招聘",
+      "source_ids": [
+        "tencent"
+      ],
+      "status": "active",
+      "demo": false,
+      "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2095766661624938496"
+    },
+    {
+      "id": "1cdcff60b5c68f06e86c",
+      "title": "腾讯云-AI 产品经理（AgentHosting 方向）",
+      "company": "腾讯",
+      "location": "中国 · 深圳",
+      "workplace": "unknown",
+      "employment_type": "",
+      "salary": "",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2128148403958493184",
+      "description": "1.围绕 AgentHosting、ClawPro 等产品，深入了解开发者和企业用户需求，探索 Agent 在企业业务中的应用机会，推动典型场景快速验证与落地； 2.负责重点场景的产品设计与原型验证，使用 AI 编程或原型工具制作可试用的 Demo，结合任务完成情况、交接耗时和用户反馈推进迭代； 3.通过场景 Demo、开发者社区和用户群推动产品试用，协同研发、设计及客户团队开展企业试点，解决权限、稳定性和成本等问题，推动成熟场景规模化应用。",
+      "tags": [
+        "产品",
+        "CSIG",
+        "三年以上工作经验"
+      ],
+      "published_at": null,
+      "updated_at": "2026-12-09T16:00:00Z",
+      "expires_at": null,
+      "first_seen_at": "2026-12-10T15:56:40Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
+      "source_id": "tencent",
+      "source_name": "腾讯招聘",
+      "source_ids": [
+        "tencent"
+      ],
+      "status": "active",
+      "demo": false,
+      "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2128148403958493184"
+    },
+    {
+      "id": "1278adeddd85721dbc53",
+      "title": "WorkBuddy-AI解决方案负责人（北/上/深）",
+      "company": "腾讯",
+      "location": "中国 · 深圳",
+      "workplace": "unknown",
+      "employment_type": "",
+      "salary": "",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2130928657944981504",
+      "description": "1.负责WorkBuddy与CodeBuddy产品的商业化策划与售前技术支持，针对多行业客户需求定制化设计解决方案，并向客户清晰阐述方案的价值与优势，提供专业的技术咨询与建议； 2.与销售团队紧密协同，主导从产品技术交流、方案设计到投标签约的售前全流程工作，对产品销售收入与市场份额增长负责； 3.深入研究WorkBuddy与CodeBuddy的产品架构、功能特性、技术优势及应用场景，独立完成产品功能演示与解决方案设计，持续沉淀售前技术方案与标准化交付物； 4.与产品研发团队保持紧密协作，及时传递市场需求与客户反馈，驱动产品持续迭代与优化。",
+      "tags": [
+        "产品",
+        "CSIG",
+        "五年以上工作经验"
+      ],
+      "published_at": null,
+      "updated_at": "2026-12-09T16:00:00Z",
+      "expires_at": null,
+      "first_seen_at": "2026-12-10T15:56:40Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
+      "source_id": "tencent",
+      "source_name": "腾讯招聘",
+      "source_ids": [
+        "tencent"
+      ],
+      "status": "active",
+      "demo": false,
+      "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2130928657944981504"
+    },
+    {
+      "id": "0e27c8fab0f19b560f5d",
+      "title": "买量创意编导（AI 剧情 / 入口玩法策划）",
+      "company": "腾讯",
+      "location": "中国 · 深圳",
+      "workplace": "unknown",
+      "employment_type": "",
+      "salary": "",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2130962816956542976",
+      "description": "1.爆款脚本与黄金前 3 秒设计：负责休闲游戏买量视频、副玩法试玩广告的选题脑暴、脚本撰写与分镜设计，精准设计前 3 秒吸睛钩子（Hook）及下载引导（CTA）； 2.AI 编剪一体成片：运用 AI 视频与图像工具（可灵、即梦、Vidu、Runway、Midjourney 等）配合剪映/PR，独立完成 AI 剧情短片、AI 漫剧或解说类买量素材的成片制作（不只写文档，需具备直接出片能力）； 3.全网热梗与竞品像素级拆解：每日监测快手、TikTok 及 DataEye榜单，快速捕捉全网热梗、短剧爽点与竞品爆款结构，24 小时内转化为本项目的可投素材； 4.数据复盘迭代：跟踪所负责脚本的点击率（CTR）、前 3 秒完播率与转化成本，针对跑量方向进行高频二创裂变。",
+      "tags": [
+        "营销与公关",
+        "IEG",
+        "三年以上工作经验"
+      ],
+      "published_at": null,
+      "updated_at": "2026-12-09T16:00:00Z",
+      "expires_at": null,
+      "first_seen_at": "2026-12-10T15:56:40Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
+      "source_id": "tencent",
+      "source_name": "腾讯招聘",
+      "source_ids": [
+        "tencent"
+      ],
+      "status": "active",
+      "demo": false,
+      "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2130962816956542976"
+    },
     {
       "id": "ab180fb0ee283c682155",
       "title": "混元 AI 产品经理（北京/深圳）",
@@ -22,7 +254,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-12-09T13:31:12Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -51,7 +283,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-12-09T13:31:12Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -80,7 +312,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-12-09T13:31:12Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -109,7 +341,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-12-09T13:31:12Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -225,7 +457,7 @@
       "updated_at": "2026-12-07T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-12-08T12:19:15Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -427,7 +659,7 @@
       "updated_at": "2026-12-07T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-12-08T12:19:15Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -568,7 +800,7 @@
       "updated_at": "2026-12-07T07:28:31Z",
       "expires_at": null,
       "first_seen_at": "2026-12-07T10:28:00Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "flexport",
       "source_name": "Flexport 官网",
       "source_ids": [
@@ -693,7 +925,7 @@
       "updated_at": null,
       "expires_at": null,
       "first_seen_at": "2026-09-11T03:00:49Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "remotive",
       "source_name": "Remotive",
       "source_ids": [
@@ -1760,7 +1992,7 @@
       "updated_at": null,
       "expires_at": null,
       "first_seen_at": "2026-11-01T08:01:24Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "remotive",
       "source_name": "Remotive",
       "source_ids": [
@@ -2134,10 +2366,10 @@
         "两年以上工作经验"
       ],
       "published_at": null,
-      "updated_at": "2026-12-07T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-11-25T10:21:49Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -2259,7 +2491,7 @@
       "source_ids": [
         "tencent"
       ],
-      "status": "active",
+      "status": "stale",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2118266933311877120"
     },
@@ -2288,7 +2520,7 @@
       "source_ids": [
         "tencent"
       ],
-      "status": "active",
+      "status": "stale",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2091823342423289856"
     },
@@ -2317,7 +2549,7 @@
       "source_ids": [
         "tencent"
       ],
-      "status": "active",
+      "status": "stale",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2112076044369571840"
     },
@@ -2403,7 +2635,7 @@
       "source_ids": [
         "tencent"
       ],
-      "status": "active",
+      "status": "stale",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2119629464882294784"
     },
@@ -2432,7 +2664,7 @@
       "source_ids": [
         "tencent"
       ],
-      "status": "active",
+      "status": "stale",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2089174572824965120"
     },
@@ -2519,7 +2751,7 @@
       "source_ids": [
         "tencent"
       ],
-      "status": "active",
+      "status": "stale",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2124799769984548864"
     },
@@ -2751,7 +2983,7 @@
       "source_ids": [
         "tencent"
       ],
-      "status": "active",
+      "status": "stale",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2122587666636779520"
     },
@@ -4298,7 +4530,7 @@
       "updated_at": null,
       "expires_at": null,
       "first_seen_at": "2026-11-14T07:57:21Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "remotive",
       "source_name": "Remotive",
       "source_ids": [
@@ -4573,7 +4805,7 @@
       "updated_at": null,
       "expires_at": null,
       "first_seen_at": "2026-11-12T08:47:02Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "remotive",
       "source_name": "Remotive",
       "source_ids": [
@@ -4714,16 +4946,16 @@
         "一年以上工作经验"
       ],
       "published_at": null,
-      "updated_at": "2026-11-08T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-11-10T08:47:27Z",
-      "last_seen_at": "2026-11-11T08:16:26Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
         "tencent"
       ],
-      "status": "stale",
+      "status": "active",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2029519523614457856"
     },
@@ -4746,7 +4978,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-11-10T08:47:27Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -4775,7 +5007,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-11-10T08:47:27Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -5094,7 +5326,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-11-10T08:47:27Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -5120,16 +5352,16 @@
         "两年以上工作经验"
       ],
       "published_at": null,
-      "updated_at": "2026-11-08T16:00:00Z",
+      "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-11-10T08:47:27Z",
-      "last_seen_at": "2026-11-11T08:16:26Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
         "tencent"
       ],
-      "status": "stale",
+      "status": "active",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=1950032115714359296"
     },
@@ -5152,7 +5384,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-11-10T08:47:27Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -5286,17 +5518,17 @@
       "employment_type": "",
       "salary": "",
       "url": "https://careers.tencent.com/jobdesc.html?postId=2118623878107545600",
-      "description": "1.负责分析定位引擎Crash问题以及底层BUG，并解决优化； 2.负责引擎性能分析和优化，包括卡顿，内存，功耗，并制定规范推动落地； 3.负责研效提升，分析定位卡点，优化工具链和管线，制定相应标准和规范； 4.关注业界发展和前沿技术，预研和验证新技术的可行性和落地效果。",
+      "description": "1.客户端稳定性：负责定位分析游戏崩溃问题，并推动优化解决； 2.客户端兼容性：协助负责游戏图形兼容性问题分析处理，并推动解决； 3.引擎底层研发和疑难攻坚：负责 Unity 引擎相关功能开发、修改与维护，定位并解决引擎底层 Crash、BUG 及疑难问题； 4.前沿技术：关注业界发展和前沿技术，预研和验证新技术的可行性和落地效果。",
       "tags": [
         "技术",
         "IEG",
         "两年以上工作经验"
       ],
       "published_at": null,
-      "updated_at": "2026-12-08T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-11-09T08:36:52Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -5469,7 +5701,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-11-09T08:36:52Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -7149,7 +7381,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-11-02T08:10:23Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -8162,7 +8394,7 @@
       "updated_at": "2026-12-04T02:01:39Z",
       "expires_at": null,
       "first_seen_at": "2026-10-28T07:17:02Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "flexport",
       "source_name": "Flexport 官网",
       "source_ids": [
@@ -10910,16 +11142,16 @@
         "五年以上工作经验"
       ],
       "published_at": null,
-      "updated_at": "2026-10-19T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-10-20T06:29:51Z",
-      "last_seen_at": "2026-10-21T06:29:22Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
         "tencent"
       ],
-      "status": "stale",
+      "status": "active",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2098253255363702784"
     },
@@ -11113,16 +11345,16 @@
         "五年以上工作经验"
       ],
       "published_at": null,
-      "updated_at": "2026-11-12T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-10-20T06:29:51Z",
-      "last_seen_at": "2026-11-16T08:31:02Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
         "tencent"
       ],
-      "status": "stale",
+      "status": "active",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2098253252868096000"
     },
@@ -11229,16 +11461,16 @@
         "三年以上工作经验"
       ],
       "published_at": null,
-      "updated_at": "2026-11-18T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-10-20T06:29:51Z",
-      "last_seen_at": "2026-11-22T08:42:25Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
         "tencent"
       ],
-      "status": "stale",
+      "status": "active",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2098253188510695424"
     },
@@ -11258,16 +11490,16 @@
         "三年以上工作经验"
       ],
       "published_at": null,
-      "updated_at": "2026-10-19T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-10-20T06:29:51Z",
-      "last_seen_at": "2026-10-21T06:29:22Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
         "tencent"
       ],
-      "status": "stale",
+      "status": "active",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2098332756202401792"
     },
@@ -14226,7 +14458,7 @@
       "updated_at": "2026-11-18T16:52:51Z",
       "expires_at": null,
       "first_seen_at": "2026-10-12T07:55:31Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "flexport",
       "source_name": "Flexport 官网",
       "source_ids": [
@@ -14806,7 +15038,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-10-10T07:41:14Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -15066,7 +15298,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-10-10T07:41:14Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -15095,7 +15327,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-10-10T07:41:14Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -15237,16 +15469,16 @@
         "三年以上工作经验"
       ],
       "published_at": null,
-      "updated_at": "2026-11-09T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-10-10T07:41:14Z",
-      "last_seen_at": "2026-11-12T08:47:02Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
         "tencent"
       ],
-      "status": "stale",
+      "status": "active",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=1788096480758734848"
     },
@@ -15327,7 +15559,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-10-10T07:41:14Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -15501,7 +15733,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-10-09T07:57:19Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -15527,16 +15759,16 @@
         "两年以上工作经验"
       ],
       "published_at": null,
-      "updated_at": "2026-11-09T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-10-09T07:57:19Z",
-      "last_seen_at": "2026-11-11T08:16:26Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
         "tencent"
       ],
-      "status": "stale",
+      "status": "active",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2009466235191971840"
     },
@@ -15704,7 +15936,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-10-09T07:57:19Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -15733,7 +15965,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-10-09T07:57:19Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -15788,16 +16020,16 @@
         "三年以上工作经验"
       ],
       "published_at": null,
-      "updated_at": "2026-11-09T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-10-09T07:57:19Z",
-      "last_seen_at": "2026-11-12T08:47:02Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
         "tencent"
       ],
-      "status": "stale",
+      "status": "active",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2007659820529901568"
     },
@@ -15846,16 +16078,16 @@
         "三年以上工作经验"
       ],
       "published_at": null,
-      "updated_at": "2026-10-11T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-10-09T07:57:19Z",
-      "last_seen_at": "2026-10-14T06:38:30Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
         "tencent"
       ],
-      "status": "stale",
+      "status": "active",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2100835485801955328"
     },
@@ -15990,16 +16222,16 @@
         "一年以上工作经验"
       ],
       "published_at": null,
-      "updated_at": "2026-11-09T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-10-09T07:57:19Z",
-      "last_seen_at": "2026-11-11T08:16:26Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
         "tencent"
       ],
-      "status": "stale",
+      "status": "active",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2027658886831570944"
     },
@@ -16225,7 +16457,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-10-09T07:57:19Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -16453,16 +16685,16 @@
         "五年以上工作经验"
       ],
       "published_at": null,
-      "updated_at": "2026-11-08T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-10-09T07:57:19Z",
-      "last_seen_at": "2026-11-10T08:47:27Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
         "tencent"
       ],
-      "status": "stale",
+      "status": "active",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=1997832256168812544"
     },
@@ -16514,7 +16746,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-10-09T07:57:19Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -16688,7 +16920,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-10-09T07:57:19Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -16775,7 +17007,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-10-09T07:57:19Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -17354,7 +17586,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-10-08T07:56:59Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -17846,7 +18078,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-10-08T07:56:59Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -17872,10 +18104,10 @@
         "五年以上工作经验"
       ],
       "published_at": null,
-      "updated_at": "2026-12-08T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-10-08T07:56:59Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -18049,7 +18281,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-10-08T07:56:59Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -18948,7 +19180,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-30T07:17:26Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -21607,16 +21839,16 @@
         "一年以上工作经验"
       ],
       "published_at": null,
-      "updated_at": "2026-11-08T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-25T06:32:23Z",
-      "last_seen_at": "2026-11-11T08:16:26Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
         "tencent"
       ],
-      "status": "stale",
+      "status": "active",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=1958073221844717568"
     },
@@ -21755,7 +21987,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-25T06:32:23Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -22161,7 +22393,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-24T06:39:55Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -22420,7 +22652,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-24T06:39:55Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -23729,7 +23961,7 @@
       "source_ids": [
         "tencent"
       ],
-      "status": "active",
+      "status": "stale",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2033448339554598912"
     },
@@ -24041,7 +24273,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-21T06:59:02Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -24157,7 +24389,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-21T06:59:02Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -24186,7 +24418,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-21T06:59:02Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -24241,16 +24473,16 @@
         "一年以上工作经验"
       ],
       "published_at": null,
-      "updated_at": "2026-11-19T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-21T06:59:02Z",
-      "last_seen_at": "2026-11-23T09:40:51Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
         "tencent"
       ],
-      "status": "stale",
+      "status": "active",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2089604837229641728"
     },
@@ -24358,7 +24590,7 @@
       "updated_at": "2026-11-04T16:38:51Z",
       "expires_at": null,
       "first_seen_at": "2026-09-21T06:59:02Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "flexport",
       "source_name": "Flexport 官网",
       "source_ids": [
@@ -24677,7 +24909,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-21T06:59:02Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -24967,7 +25199,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-21T06:59:02Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -24993,16 +25225,16 @@
         "一年以上工作经验"
       ],
       "published_at": null,
-      "updated_at": "2026-11-08T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-21T06:59:02Z",
-      "last_seen_at": "2026-11-11T08:16:26Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
         "tencent"
       ],
-      "status": "stale",
+      "status": "active",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2064594834597003264"
     },
@@ -25283,10 +25515,10 @@
         "一年以上工作经验"
       ],
       "published_at": null,
-      "updated_at": "2026-12-06T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-21T06:59:02Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -25629,16 +25861,16 @@
         "五年以上工作经验"
       ],
       "published_at": null,
-      "updated_at": "2026-11-15T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-20T06:51:35Z",
-      "last_seen_at": "2026-11-18T09:01:15Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
         "tencent"
       ],
-      "status": "stale",
+      "status": "active",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2098252336337170432"
     },
@@ -26531,7 +26763,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-19T06:29:39Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -27748,7 +27980,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-18T06:31:47Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -27864,7 +28096,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-18T06:31:47Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -28420,7 +28652,7 @@
       "source_ids": [
         "tencent"
       ],
-      "status": "active",
+      "status": "stale",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2056017578089955328"
     },
@@ -28672,16 +28904,16 @@
         "五年以上工作经验"
       ],
       "published_at": null,
-      "updated_at": "2026-09-15T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-17T06:35:42Z",
-      "last_seen_at": "2026-09-18T06:31:47Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
         "tencent"
       ],
-      "status": "stale",
+      "status": "active",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2100123325652189184"
     },
@@ -28971,7 +29203,7 @@
       "source_ids": [
         "tencent"
       ],
-      "status": "active",
+      "status": "stale",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2056017577251090432"
     },
@@ -29429,7 +29661,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-16T06:37:33Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -29782,7 +30014,7 @@
       "source_ids": [
         "tencent"
       ],
-      "status": "active",
+      "status": "stale",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2080866359276912640"
     },
@@ -29948,7 +30180,7 @@
       "updated_at": "2026-11-20T08:17:09Z",
       "expires_at": null,
       "first_seen_at": "2026-09-16T06:37:33Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "flexport",
       "source_name": "Flexport 官网",
       "source_ids": [
@@ -30069,7 +30301,7 @@
       "source_ids": [
         "tencent"
       ],
-      "status": "active",
+      "status": "stale",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2080866356584169472"
     },
@@ -30214,7 +30446,7 @@
       "source_ids": [
         "tencent"
       ],
-      "status": "active",
+      "status": "stale",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2092447906002022400"
     },
@@ -30329,7 +30561,7 @@
       "source_ids": [
         "tencent"
       ],
-      "status": "active",
+      "status": "stale",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2092163142850363392"
     },
@@ -30438,7 +30670,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-16T06:37:33Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -31099,16 +31331,16 @@
         "三年以上工作经验"
       ],
       "published_at": null,
-      "updated_at": "2026-09-13T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-15T06:36:56Z",
-      "last_seen_at": "2026-09-15T06:36:56Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
         "tencent"
       ],
-      "status": "stale",
+      "status": "active",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2098332760807747584"
     },
@@ -31420,7 +31652,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-15T06:36:56Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -31677,16 +31909,16 @@
         "一年以上工作经验"
       ],
       "published_at": null,
-      "updated_at": "2026-11-08T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-15T06:36:56Z",
-      "last_seen_at": "2026-11-11T08:16:26Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
         "tencent"
       ],
-      "status": "stale",
+      "status": "active",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2075441484701806592"
     },
@@ -32225,10 +32457,10 @@
         "两年以上工作经验"
       ],
       "published_at": null,
-      "updated_at": "2026-11-25T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-15T06:36:56Z",
-      "last_seen_at": "2026-11-30T10:29:35Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -32949,10 +33181,10 @@
         "一年以上工作经验"
       ],
       "published_at": null,
-      "updated_at": "2026-11-23T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-15T06:36:56Z",
-      "last_seen_at": "2026-11-26T09:58:56Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -34669,7 +34901,7 @@
       "source_ids": [
         "tencent"
       ],
-      "status": "active",
+      "status": "stale",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2092279866727776256"
     },
@@ -34979,10 +35211,10 @@
         "两年以上工作经验"
       ],
       "published_at": null,
-      "updated_at": "2026-11-24T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-12T01:14:42Z",
-      "last_seen_at": "2026-11-29T09:19:20Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -35011,7 +35243,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-12T01:14:42Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -35387,7 +35619,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-12T01:14:42Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -35412,16 +35644,16 @@
         "不限"
       ],
       "published_at": null,
-      "updated_at": "2026-09-20T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-12T01:14:42Z",
-      "last_seen_at": "2026-09-23T06:34:41Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
         "tencent"
       ],
-      "status": "stale",
+      "status": "active",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2098252452842352640"
     },
@@ -35556,16 +35788,16 @@
         "不限"
       ],
       "published_at": null,
-      "updated_at": "2026-10-29T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-12T01:14:42Z",
-      "last_seen_at": "2026-11-02T08:10:23Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
         "tencent"
       ],
-      "status": "stale",
+      "status": "active",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2098252450778759168"
     },
@@ -35585,10 +35817,10 @@
         "三年以上工作经验"
       ],
       "published_at": null,
-      "updated_at": "2026-11-29T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-12T01:14:42Z",
-      "last_seen_at": "2026-12-02T23:18:22Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -35817,10 +36049,10 @@
         "三年以上工作经验"
       ],
       "published_at": null,
-      "updated_at": "2026-12-03T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-12T01:14:42Z",
-      "last_seen_at": "2026-12-08T12:19:15Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -36020,16 +36252,16 @@
         "两年以上工作经验"
       ],
       "published_at": null,
-      "updated_at": "2026-09-13T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-12T01:14:42Z",
-      "last_seen_at": "2026-09-14T06:55:18Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
         "tencent"
       ],
-      "status": "stale",
+      "status": "active",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2098283818011242496"
     },
@@ -36080,7 +36312,7 @@
       "updated_at": null,
       "expires_at": null,
       "first_seen_at": "2026-09-11T03:00:49Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "xsolla",
       "source_name": "Xsolla 官网",
       "source_ids": [
@@ -36106,16 +36338,16 @@
         "五年以上工作经验"
       ],
       "published_at": null,
-      "updated_at": "2026-11-09T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-11T03:00:49Z",
-      "last_seen_at": "2026-11-11T08:16:26Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
         "tencent"
       ],
-      "status": "stale",
+      "status": "active",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=1922205116874727424"
     },
@@ -36136,7 +36368,7 @@
       "updated_at": "2026-11-04T16:38:51Z",
       "expires_at": null,
       "first_seen_at": "2026-09-11T03:00:49Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "flexport",
       "source_name": "Flexport 官网",
       "source_ids": [
@@ -36229,7 +36461,7 @@
       "source_ids": [
         "tencent"
       ],
-      "status": "active",
+      "status": "stale",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2092449390294904832"
     },
@@ -36432,7 +36664,7 @@
       "source_ids": [
         "tencent"
       ],
-      "status": "active",
+      "status": "stale",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2091785026114076672"
     },
@@ -36571,7 +36803,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-11T03:00:49Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -36803,7 +37035,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-11T03:00:49Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -36859,7 +37091,7 @@
       "updated_at": "2026-11-04T16:38:51Z",
       "expires_at": null,
       "first_seen_at": "2026-09-11T03:00:49Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "flexport",
       "source_name": "Flexport 官网",
       "source_ids": [
@@ -36946,7 +37178,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-11T03:00:49Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -37264,7 +37496,7 @@
       "updated_at": null,
       "expires_at": null,
       "first_seen_at": "2026-09-11T03:00:49Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "xsolla",
       "source_name": "Xsolla 官网",
       "source_ids": [
@@ -37292,7 +37524,7 @@
       "updated_at": null,
       "expires_at": null,
       "first_seen_at": "2026-09-11T03:00:49Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "xsolla",
       "source_name": "Xsolla 官网",
       "source_ids": [
@@ -37385,7 +37617,7 @@
       "source_ids": [
         "tencent"
       ],
-      "status": "active",
+      "status": "stale",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2092449396993212416"
     },
@@ -37609,7 +37841,7 @@
       "updated_at": "2026-11-10T05:24:06Z",
       "expires_at": null,
       "first_seen_at": "2026-09-11T03:00:49Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "flexport",
       "source_name": "Flexport 官网",
       "source_ids": [
@@ -37869,7 +38101,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-11T03:00:49Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -38704,7 +38936,7 @@
       "updated_at": "2026-11-04T16:38:51Z",
       "expires_at": null,
       "first_seen_at": "2026-09-11T03:00:49Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "flexport",
       "source_name": "Flexport 官网",
       "source_ids": [
@@ -38791,7 +39023,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-11T03:00:49Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -38848,7 +39080,7 @@
       "updated_at": null,
       "expires_at": null,
       "first_seen_at": "2026-09-11T03:00:49Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "xsolla",
       "source_name": "Xsolla 官网",
       "source_ids": [
@@ -38903,10 +39135,10 @@
         "一年以上工作经验"
       ],
       "published_at": null,
-      "updated_at": "2026-12-06T16:00:00Z",
+      "updated_at": "2026-12-09T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-11T03:00:49Z",
-      "last_seen_at": "2026-12-08T12:19:15Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
@@ -38941,7 +39173,7 @@
       "source_ids": [
         "tencent"
       ],
-      "status": "active",
+      "status": "stale",
       "demo": false,
       "evidence_url": "https://careers.tencent.com/jobdesc.html?postId=2092449394560516096"
     },
@@ -39049,7 +39281,7 @@
       "updated_at": "2026-12-08T16:00:00Z",
       "expires_at": null,
       "first_seen_at": "2026-09-11T03:00:49Z",
-      "last_seen_at": "2026-12-09T13:31:12Z",
+      "last_seen_at": "2026-12-10T15:56:40Z",
       "source_id": "tencent",
       "source_name": "腾讯招聘",
       "source_ids": [
