@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "started_at": "2026-12-12T16:00:13Z",
-  "finished_at": "2026-12-12T16:00:41Z",
+  "started_at": "2026-12-13T14:56:45Z",
+  "finished_at": "2026-12-13T14:56:57Z",
   "mode": "live",
   "status": "partial",
   "total_jobs": 1366,
@@ -11,12 +11,12 @@
       "name": "腾讯招聘",
       "adapter": "tencent",
       "status": "partial",
-      "found": 200,
+      "found": 199,
       "accepted": 100,
-      "message": "已读取 200 条；无效 0 条；达到页数上限",
+      "message": "已读取 199 条；无效 0 条；达到页数上限",
       "coverage": "partial",
       "config_fingerprint": "c7e92cb6471751d48adc",
-      "observed_at": "2026-12-12T16:00:13Z"
+      "observed_at": "2026-12-13T14:56:45Z"
     },
     {
       "source_id": "flexport",
@@ -28,7 +28,7 @@
       "message": "已读取 227 条；无效 0 条",
       "coverage": "partial",
       "config_fingerprint": "e243e05c25bf93901356",
-      "observed_at": "2026-12-12T16:00:13Z"
+      "observed_at": "2026-12-13T14:56:45Z"
     },
     {
       "source_id": "xsolla",
@@ -40,19 +40,19 @@
       "message": "已读取 181 条；无效 1 条",
       "coverage": "partial",
       "config_fingerprint": "c70b648dec584d176074",
-      "observed_at": "2026-12-12T16:00:13Z"
+      "observed_at": "2026-12-13T14:56:45Z"
     },
     {
       "source_id": "remotive",
       "name": "Remotive",
       "adapter": "remotive",
-      "status": "cached",
-      "found": 13,
-      "accepted": 4,
-      "message": "沿用近期结果；最低抓取间隔 24 小时，保留原核验时间",
+      "status": "ok",
+      "found": 12,
+      "accepted": 2,
+      "message": "已读取 12 条；无效 0 条",
       "coverage": "partial",
       "config_fingerprint": "86bc35e18fd62717253c",
-      "observed_at": "2026-12-11T17:03:26Z"
+      "observed_at": "2026-12-13T14:56:45Z"
     },
     {
       "source_id": "boss",
