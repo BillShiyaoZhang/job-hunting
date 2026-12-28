@@ -1,46 +1,46 @@
 {
   "schema_version": 1,
-  "started_at": "2026-12-27T07:42:20Z",
-  "finished_at": "2026-12-27T07:42:31Z",
+  "started_at": "2026-12-28T08:44:57Z",
+  "finished_at": "2026-12-28T08:45:25Z",
   "mode": "live",
   "status": "partial",
-  "total_jobs": 1430,
+  "total_jobs": 1438,
   "sources": [
     {
       "source_id": "tencent",
       "name": "腾讯招聘",
       "adapter": "tencent",
       "status": "partial",
-      "found": 198,
-      "accepted": 100,
-      "message": "已读取 199 条；无效 1 条；达到页数上限；达到结果上限",
+      "found": 200,
+      "accepted": 93,
+      "message": "已读取 200 条；无效 0 条；达到页数上限",
       "coverage": "partial",
       "config_fingerprint": "c7e92cb6471751d48adc",
-      "observed_at": "2026-12-27T07:42:20Z"
+      "observed_at": "2026-12-28T08:44:57Z"
     },
     {
       "source_id": "flexport",
       "name": "Flexport 官网",
       "adapter": "greenhouse",
       "status": "ok",
-      "found": 232,
+      "found": 233,
       "accepted": 8,
-      "message": "已读取 232 条；无效 0 条",
+      "message": "已读取 233 条；无效 0 条",
       "coverage": "partial",
       "config_fingerprint": "e243e05c25bf93901356",
-      "observed_at": "2026-12-27T07:42:20Z"
+      "observed_at": "2026-12-28T08:44:57Z"
     },
     {
       "source_id": "xsolla",
       "name": "Xsolla 官网",
       "adapter": "lever",
       "status": "partial",
-      "found": 175,
+      "found": 174,
       "accepted": 4,
-      "message": "已读取 177 条；无效 2 条",
+      "message": "已读取 176 条；无效 2 条",
       "coverage": "partial",
       "config_fingerprint": "c70b648dec584d176074",
-      "observed_at": "2026-12-27T07:42:20Z"
+      "observed_at": "2026-12-28T08:44:57Z"
     },
     {
       "source_id": "remotive",
@@ -52,7 +52,7 @@
       "message": "已读取 11 条；无效 0 条",
       "coverage": "partial",
       "config_fingerprint": "86bc35e18fd62717253c",
-      "observed_at": "2026-12-27T07:42:20Z"
+      "observed_at": "2026-12-28T08:44:57Z"
     },
     {
       "source_id": "boss",
