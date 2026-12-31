@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "started_at": "2026-12-30T08:28:30Z",
-  "finished_at": "2026-12-30T08:28:41Z",
+  "started_at": "2026-12-31T08:31:01Z",
+  "finished_at": "2026-12-31T08:31:13Z",
   "mode": "live",
   "status": "partial",
-  "total_jobs": 1453,
+  "total_jobs": 1456,
   "sources": [
     {
       "source_id": "tencent",
@@ -12,23 +12,23 @@
       "adapter": "tencent",
       "status": "partial",
       "found": 200,
-      "accepted": 99,
+      "accepted": 87,
       "message": "已读取 200 条；无效 0 条；达到页数上限",
       "coverage": "partial",
       "config_fingerprint": "c7e92cb6471751d48adc",
-      "observed_at": "2026-12-30T08:28:30Z"
+      "observed_at": "2026-12-31T08:31:01Z"
     },
     {
       "source_id": "flexport",
       "name": "Flexport 官网",
       "adapter": "greenhouse",
       "status": "ok",
-      "found": 234,
+      "found": 236,
       "accepted": 7,
-      "message": "已读取 234 条；无效 0 条",
+      "message": "已读取 236 条；无效 0 条",
       "coverage": "partial",
       "config_fingerprint": "e243e05c25bf93901356",
-      "observed_at": "2026-12-30T08:28:30Z"
+      "observed_at": "2026-12-31T08:31:01Z"
     },
     {
       "source_id": "xsolla",
@@ -40,19 +40,19 @@
       "message": "已读取 176 条；无效 2 条",
       "coverage": "partial",
       "config_fingerprint": "c70b648dec584d176074",
-      "observed_at": "2026-12-30T08:28:30Z"
+      "observed_at": "2026-12-31T08:31:01Z"
     },
     {
       "source_id": "remotive",
       "name": "Remotive",
       "adapter": "remotive",
-      "status": "cached",
+      "status": "ok",
       "found": 10,
       "accepted": 2,
-      "message": "沿用近期结果；最低抓取间隔 24 小时，保留原核验时间",
+      "message": "已读取 10 条；无效 0 条",
       "coverage": "partial",
       "config_fingerprint": "86bc35e18fd62717253c",
-      "observed_at": "2026-12-29T08:46:59Z"
+      "observed_at": "2026-12-31T08:31:01Z"
     },
     {
       "source_id": "boss",
